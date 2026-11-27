@@ -1,0 +1,14 @@
+{
+	"name": "packages",
+	"private": true,
+	"version": "0.0.0",
+	"scripts": {
+		"i18n": "node i18n/script/index.mjs",
+		"theme": "node theme/script/index.mjs"
+	},
+	"dependencies": {
+		"@saco/file-worker": "^1.0.0",
+		"@saco/theme": "^2.0.3",
+		"@saco/ui": "^2.0.1"
+	}
+}

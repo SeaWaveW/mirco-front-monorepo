@@ -1,0 +1,49 @@
+{
+	"name": "vue2",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"serve": "dotenv -e .env.development vue-cli-service serve",
+		"build": "dotenv -e .env.production vue-cli-service build",
+		"lint": "vue-cli-service lint",
+		"style-lint": "stylelint  src/**/*.{vue,scss,css,sass,less} --fix",
+		"postinstall": "node postinstall.js"
+	},
+	"dependencies": {
+		"axios": "0.21.4",
+		"core-js": "^3.8.3",
+		"element-ui": "2.15.13",
+		"vue": "2.6.11",
+		"vue-class-component": "7.2.6",
+		"vue-property-decorator": "8.5.1",
+		"vue-router": "3.6.5",
+		"vuex": "3.6.2",
+		"vuex-along": "1.2.13",
+		"vuex-class": "0.3.2"
+	},
+	"devDependencies": {
+		"@saco/script": "^1.0.3",
+		"@saco/types": "^1.0.1",
+		"@types/bmapgl": "^0.0.7",
+		"@types/node": "16",
+		"@types/webpack-env": "1.18.5",
+		"@vue/cli-plugin-babel": "4.5.19",
+		"@vue/cli-plugin-router": "4.5.19",
+		"@vue/cli-plugin-typescript": "4.5.19",
+		"@vue/cli-plugin-vuex": "4.5.19",
+		"@vue/cli-service": "4.5.19",
+		"babel-plugin-component": "1.1.1",
+		"compression-webpack-plugin": "5.0.2",
+		"dotenv-cli": "7.3.0",
+		"sass": "1.32.13",
+		"sass-loader": "10.0.3",
+		"autoprefixer": "9.8.8",
+		"tailwindcss": "1.9.6",
+		"sockjs-client": "1.5.1",
+		"terser-webpack-plugin": "4.2.3",
+		"tslib": "^2.8.1",
+		"typescript": "~4.0.0",
+		"vue-template-compiler": "2.6.11",
+		"webpack": "4.46.0"
+	}
+}

@@ -1,0 +1,138 @@
+$main: #6664d3;
+$primary: #409eff;
+$success: #67c23a;
+$warning: #e6a23c;
+$danger: #f56c6c;
+$error: $danger;
+$info: #909399;
+$white: #ffffff;
+$black: #000000;
+
+$main-one: mix($main, $white, 90%);
+$main-two: mix($main, $white, 80%);
+$main-three: mix($main, $white, 70%);
+$main-four: mix($main, $white, 60%);
+$main-five: mix($main, $white, 50%);
+$main-six: mix($main, $white, 40%);
+$main-seven: mix($main, $white, 30%);
+$main-eight: mix($main, $white, 20%);
+$main-nine: mix($main, $white, 10%);
+
+$primary-one: mix($primary, $white, 90%);
+$primary-two: mix($primary, $white, 80%);
+$primary-three: mix($primary, $white, 70%);
+$primary-four: mix($primary, $white, 60%);
+$primary-five: mix($primary, $white, 50%);
+$primary-six: mix($primary, $white, 40%);
+$primary-seven: mix($primary, $white, 30%);
+$primary-eight: mix($primary, $white, 20%);
+$primary-nine: mix($primary, $white, 10%);
+
+$success-one: mix($success, $white, 90%);
+$success-two: mix($success, $white, 80%);
+$success-three: mix($success, $white, 70%);
+$success-four: mix($success, $white, 60%);
+$success-five: mix($success, $white, 50%);
+$success-six: mix($success, $white, 40%);
+$success-seven: mix($success, $white, 30%);
+$success-eight: mix($success, $white, 20%);
+$success-nine: mix($success, $white, 10%);
+
+$warning-one: mix($warning, $white, 90%);
+$warning-two: mix($warning, $white, 80%);
+$warning-three: mix($warning, $white, 70%);
+$warning-four: mix($warning, $white, 60%);
+$warning-five: mix($warning, $white, 50%);
+$warning-six: mix($warning, $white, 40%);
+$warning-seven: mix($warning, $white, 30%);
+$warning-eight: mix($warning, $white, 20%);
+$warning-nine: mix($warning, $white, 10%);
+
+$danger-one: mix($danger, $white, 90%);
+$danger-two: mix($danger, $white, 80%);
+$danger-three: mix($danger, $white, 70%);
+$danger-four: mix($danger, $white, 60%);
+$danger-five: mix($danger, $white, 50%);
+$danger-six: mix($danger, $white, 40%);
+$danger-seven: mix($danger, $white, 30%);
+$danger-eight: mix($danger, $white, 20%);
+$danger-nine: mix($danger, $white, 10%);
+
+$error-one: mix($danger, $white, 90%);
+$error-two: mix($danger, $white, 80%);
+$error-three: mix($danger, $white, 70%);
+$error-four: mix($danger, $white, 60%);
+$error-five: mix($danger, $white, 50%);
+$error-six: mix($danger, $white, 40%);
+$error-seven: mix($danger, $white, 30%);
+$error-eight: mix($danger, $white, 20%);
+$error-nine: mix($danger, $white, 10%);
+
+$info-one: mix($info, $white, 90%);
+$info-two: mix($info, $white, 80%);
+$info-three: mix($info, $white, 70%);
+$info-four: mix($info, $white, 60%);
+$info-five: mix($info, $white, 50%);
+$info-six: mix($info, $white, 40%);
+$info-seven: mix($info, $white, 30%);
+$info-eight: mix($info, $white, 20%);
+$info-nine: mix($info, $white, 10%);
+
+$white-one-rgb: rgba($white, 0.1);
+$white-two-rgb: rgba($white, 0.2);
+$white-three-rgb: rgba($white, 0.3);
+$white-four-rgb: rgba($white, 0.4);
+$white-five-rgb: rgba($white, 0.5);
+$white-six-rgb: rgba($white, 0.6);
+$white-seven-rgb: rgba($white, 0.7);
+$white-eight-rgb: rgba($white, 0.8);
+$white-nine-rgb: rgba($white, 0.9);
+
+$black-one: mix($black, $white, 90%);
+$black-two: mix($black, $white, 80%);
+$black-three: mix($black, $white, 70%);
+$black-four: mix($black, $white, 60%);
+$black-five: mix($black, $white, 50%);
+$black-six: mix($black, $white, 40%);
+$black-seven: mix($black, $white, 30%);
+$black-eight: mix($black, $white, 20%);
+$black-nine: mix($black, $white, 10%);
+$black-one-rgb: rgba($black, 0.1);
+$black-two-rgb: rgba($black, 0.2);
+$black-three-rgb: rgba($black, 0.3);
+$black-four-rgb: rgba($black, 0.4);
+$black-five-rgb: rgba($black, 0.5);
+$black-six-rgb: rgba($black, 0.6);
+$black-seven-rgb: rgba($black, 0.7);
+$black-eight-rgb: rgba($black, 0.8);
+$black-nine-rgb: rgba($black, 0.9);
+
+@mixin useDark {
+	html[theme-type='dark'] & {
+		@content;
+	}
+}
+@mixin use-dark {
+	@include useDark {
+		@content;
+	}
+}
+
+/* ---------------------- const ---------------------- */
+$times: 0.3s;
+/* ---------------------- mixin ---------------------- */
+@mixin shadow {
+	box-shadow:
+		-1px -1px 2px $white-four-rgb,
+		1px 1px 2px $white-four-rgb;
+}
+@mixin glass {
+	background-color: $white-two-rgb;
+	backdrop-filter: blur(10px);
+	@include shadow();
+}
+@mixin mask {
+	position: absolute;
+	inset: 0;
+	background-color: $black-five-rgb;
+}

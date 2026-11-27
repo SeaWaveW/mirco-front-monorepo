@@ -1,0 +1,16 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "ESNext",
+		"moduleResolution": "node",
+		"strict": true,
+		"jsx": "preserve",
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"skipLibCheck": true,
+		"noEmit": true,
+		"lib": ["ESNext", "DOM"]
+	},
+	"include": ["**/*.ts", "**/*.vue", "**/*.d.ts"],
+	"exclude": ["node_modules"]
+}

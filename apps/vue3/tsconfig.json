@@ -1,0 +1,46 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"useDefineForClassFields": true,
+		"module": "ESNext",
+		"moduleResolution": "Node",
+		"strict": true,
+		"jsx": "preserve",
+		"resolveJsonModule": true,
+		"isolatedModules": true,
+		"esModuleInterop": true,
+		"lib": ["ESNext", "DOM"],
+		"skipLibCheck": true,
+		"noEmit": true,
+		// path alias: benchmarking vite.config.ts - alias ↓
+		"baseUrl": "./",
+		"paths": {
+			"!/*": ["../main/*"],
+			"#/*": ["config/*"],
+			"@/*": ["src/*"],
+			"@api/*": ["src/api/*"],
+			"@assets/*": ["src/assets/*"],
+			"@components/*": ["src/components/*"],
+			"@directives/*": ["src/directives/*"],
+			"@router/*": ["src/router/*"],
+			"@store/*": ["src/store/*"],
+			"@views/*": ["src/views/*"]
+		},
+
+		"types": [
+			"vite/client", // 在业务代码中可以使用 import.meta.env
+			"webpack-env", // 可以使用require.context，但不建议
+			"node"
+		],
+		// Virtual script not found, may missing <script lang="ts"> / "allowJs": true / jsconfig.json.volar
+		"allowJs": true,
+		"allowSyntheticDefaultImports": true
+	},
+	"include": [
+		// 解析无法识别的vue文件
+		".setting/types",
+		"config",
+		"src",
+		"vite.config.ts"
+	]
+}

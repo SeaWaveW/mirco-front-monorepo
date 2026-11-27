@@ -1,0 +1,406 @@
+@use 'sass:map';
+
+/* 由 style.xlsx 生成，不要手改。亮色、暗色同一条 */
+$theme-colors: (
+	primary-color: (
+		light: #266FFF,
+		dark: #3B82F6,
+		remark: '主色调',
+	),
+
+	success-color: (
+		light: #71C016,
+		dark: #34D399,
+		remark: '成功色',
+	),
+
+	warning-color: (
+		light: #C29300,
+		dark: #FBBF24,
+		remark: '警告色',
+	),
+
+	danger-color: (
+		light: #FF0000,
+		dark: #FB7185,
+		remark: '危险色',
+	),
+
+	info-color: (
+		light: #888888,
+		dark: #94A3B8,
+		remark: '信息色',
+	),
+
+	white-color: (
+		light: #FFFFFF,
+		dark: #EAF2FF,
+		remark: '白色（表格高光）',
+	),
+
+	black-color: (
+		light: #000000,
+		dark: #070B14,
+		remark: '黑色',
+	),
+
+	text-color: (
+		light: #515151,
+		dark: #CBD5E1,
+		remark: '文字色',
+	),
+
+	main-color: (
+		light: var(--primary-color),
+		dark: var(--primary-color),
+		remark: '按钮/tabs标签',
+	),
+
+	main-color-1: (
+		light: #003866,
+		dark: #93C5FD,
+		remark: '登录页四功能明细',
+	),
+
+	main-color-2: (
+		light: #143E9F,
+		dark: #E0EAFF,
+		remark: '登录页项目标题',
+	),
+
+	main-color-3: (
+		light: #5AABF9,
+		dark: #38BDF8,
+		remark: '控制台排行进度条',
+	),
+
+	main-color-4: (
+		light: #A1D5FF,
+		dark: #60A5FA,
+		remark: '导航已收藏颜色',
+	),
+
+	main-color-5: (
+		light: #B5D8FA,
+		dark: #60A5FA,
+		remark: '控制台审核图标',
+	),
+
+	main-color-6: (
+		light: #BAD8FF,
+		dark: #818CF8,
+		remark: '控制台审核图标',
+	),
+
+	main-color-7: (
+		light: #83BFF0,
+		dark: #172B4D,
+		remark: '登录页表单阴影',
+	),
+
+	main-color-8: (
+		light: #C5E5FF,
+		dark: #1E3A5F,
+		remark: '查询页主色调按钮',
+	),
+
+	main-color-9: (
+		light: #007BFF,
+		dark: #007BFF,
+		remark: '审核任务进行中模糊色',
+	),
+
+	green-color: (
+		light: var(--success-color),
+		dark: var(--success-color),
+		remark: '控制台比较文字',
+	),
+
+	green-color-1: (
+		light: #A5E7DC,
+		dark: #2DD4BF,
+		remark: '控制台审核图标',
+	),
+
+	green-color-2: (
+		light: #D4F3B1,
+		dark: #10352D,
+		remark: '成功提示背景色',
+	),
+
+	pluple-color: (
+		light: #D7C1EB,
+		dark: #C084FC,
+		remark: '控制台审核图标',
+	),
+
+	pluple-color-1: (
+		light: #D1C4FF,
+		dark: #A78BFA,
+		remark: '控制台审核图标',
+	),
+
+	red-color: (
+		light: var(--danger-color),
+		dark: var(--danger-color),
+		remark: '控制台比较文字',
+	),
+
+	red-color-1: (
+		light: #FF4747,
+		dark: #FB7185,
+		remark: '控制台文字/按钮禁用图标色',
+	),
+
+	yellow-color: (
+		light: var(--warning-color),
+		dark: var(--warning-color),
+		remark: 'IP管理风险说明',
+	),
+
+	yellow-color-1: (
+		light: #FFD0B5,
+		dark: #FDBA74,
+		remark: '控制台审核图标/下拉/日期组件的图标',
+	),
+
+	yellow-color-2: (
+		light: #FFC100,
+		dark: #FFC100,
+		remark: '文字组件警告色',
+	),
+
+	grey-color: (
+		light: var(--info-color),
+		dark: var(--info-color),
+		remark: '文件夹上传图标色/控制台比较文字/上传组件描述色',
+	),
+
+	grey-color-1: (
+		light: #898989,
+		dark: #94A3B8,
+		remark: '审核工作台agent描述',
+	),
+
+	grey-color-2: (
+		light: #8E8E8E,
+		dark: #CBD5E1,
+		remark: '输入框字体颜色',
+	),
+
+	grey-color-3: (
+		light: #909090,
+		dark: #94A3B8,
+		remark: '下拉/日期组件的图标',
+	),
+
+	grey-color-4: (
+		light: #969696,
+		dark: #8B9BB4,
+		remark: '',
+	),
+
+	grey-color-5: (
+		light: #BDBDBD,
+		dark: #64748B,
+		remark: '分页组件模糊色',
+	),
+
+	grey-color-6: (
+		light: #C2C2C2,
+		dark: #94A3B8,
+		remark: '审核工作台任务时间',
+	),
+
+	grey-color-7: (
+		light: #C9C9C9,
+		dark: #526580,
+		remark: '审核工作台进度条未达色/说明图标色/多选组件未选色',
+	),
+
+	grey-color-8: (
+		light: #CFCFCF,
+		dark: #94A3B8,
+		remark: '导航菜单更多图标',
+	),
+
+	grey-color-9: (
+		light: #D7D7D7,
+		dark: #334155,
+		remark: '导航抽屉模糊色/边框色',
+	),
+
+	grey-color-10: (
+		light: #DDDDDD,
+		dark: #64748B,
+		remark: '导航未收藏颜色',
+	),
+
+	grey-color-11: (
+		light: #E5E5E5,
+		dark: #263449,
+		remark: '导航蒙层色/表格边框色',
+	),
+
+	grey-color-12: (
+		light: #EBEBEB,
+		dark: #0B1120,
+		remark: 'layout头部背景/内容区背景',
+	),
+
+	grey-color-13: (
+		light: #F1F1F1,
+		dark: #111A2B,
+		remark: '表格单行背景色',
+	),
+
+	grey-color--14: (
+		light: var(--white-color-1),
+		dark: var(--white-color-1),
+		remark: 'layout控制台内容背景色/导航抽屉背景色',
+	),
+
+	grey-color-15: (
+		light: #C7C7C7,
+		dark: #050913,
+		remark: 'layout工具栏阴影色',
+	),
+
+	grey-color-16: (
+		light: #D6D6D6,
+		dark: #080E1B,
+		remark: '动态表单绘画区阴影',
+	),
+
+	grey-color-17: (
+		light: #BBBBBB,
+		dark: #425570,
+		remark: '下拉框搜索边框色',
+	),
+
+	grey-color-18: (
+		light: #ADADAD,
+		dark: #A7B8D0,
+		remark: '表格修改笔图标色',
+	),
+
+	grey-color-19: (
+		light: #EAEAEA,
+		dark: #EAEAEA,
+		remark: 'AI审核控制台中间卡片模糊',
+	),
+
+	grey-color-20: (
+		light: #F7F7F7,
+		dark: #F7F7F7,
+		remark: 'AI审核控制台中间卡片背景色',
+	),
+
+	grey-color-21: (
+		light: #EEEEEE,
+		dark: #EEEEEE,
+		remark: 'AI审核控制台文件夹上传背景色',
+	),
+
+	white-color-1: (
+		light: #F3F3F3,
+		dark: #131E31,
+		remark: 'layout页面工具栏背景色',
+	),
+
+	white-color-2: (
+		light: #F6F6F6,
+		dark: #19263B,
+		remark: '表格表头/双行背景色',
+	),
+
+	white-color-3: (
+		light: #FCFCFC,
+		dark: #0D1626,
+		remark: '输入框背景色',
+	),
+
+	white-color-4: (
+		light: #FAFAFA,
+		dark: #162237,
+		remark: '主页卡片背景色',
+	),
+
+	black-color-1: (
+		light: #101010,
+		dark: #EAF2FF,
+		remark: '文字颜色',
+	),
+
+	black-color-2: (
+		light: #14151C,
+		dark: #14151C,
+		remark: '遮罩背景色',
+	),
+
+	pwa-color: (
+		light: #526da2,
+		dark: #0B1120,
+		remark: '桌面栏色',
+	),
+);
+
+$theme-tone: light;
+
+@function theme-color($name, $tone: $theme-tone) {
+	@return map.get(map.get($theme-colors, $name), $tone);
+}
+
+/** 页面上的变量从色表展开，组件库的浅色档用 mix 从主色算 */
+@mixin theme-vars($tone) {
+	@each $name, $tones in $theme-colors {
+		--#{$name}: #{map.get($tones, $tone)};
+	}
+
+	$white: map.get(map.get($theme-colors, white-color), $tone);
+	$black: map.get(map.get($theme-colors, black-color), $tone);
+	@if type-of($white) == color and type-of($black) == color {
+		--saco-color-white: #{$white};
+		--saco-color-black: #{$black};
+		$levels: (
+			primary: primary-color,
+			success: success-color,
+			warning: warning-color,
+			danger: danger-color,
+			info: info-color,
+		);
+		@each $stem, $key in $levels {
+			$color: map.get(map.get($theme-colors, $key), $tone);
+			@if type-of($color) == color {
+				--saco-color-#{$stem}: #{$color};
+				--saco-color-#{$stem}-light-3: #{mix($color, $white, 70%)};
+				--saco-color-#{$stem}-light-5: #{mix($color, $white, 50%)};
+				--saco-color-#{$stem}-light-7: #{mix($color, $white, 30%)};
+				--saco-color-#{$stem}-light-8: #{mix($color, $white, 20%)};
+				--saco-color-#{$stem}-light-9: #{mix($color, $white, 10%)};
+				--saco-color-#{$stem}-dark-2: #{mix($color, $black, 80%)};
+			}
+		}
+	}
+}
+
+:root,
+html[theme-type='light'] {
+	@include theme-vars(light);
+}
+
+html[theme-type='dark'] {
+	@include theme-vars(dark);
+}
+
+@mixin theme-both {
+	$theme-tone: light !global;
+	@content;
+
+	html[theme-type='dark'] & {
+		$theme-tone: dark !global;
+		@content;
+	}
+
+	$theme-tone: light !global;
+}

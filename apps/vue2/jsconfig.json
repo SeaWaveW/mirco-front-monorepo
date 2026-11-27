@@ -1,0 +1,18 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "ESNext",
+		"moduleResolution": "node",
+		"checkJs": true,
+		"experimentalDecorators": true,
+		"allowSyntheticDefaultImports": true,
+		"baseUrl": "./",
+		"paths": {
+			"!/*": ["../main/*"],
+			"#/*": ["config/*"],
+			"@/*": ["src/*"]
+		}
+	},
+	"include": [".setting", "base", "config", "src"],
+	"exclude": ["node_modules", "dist", "public"]
+}

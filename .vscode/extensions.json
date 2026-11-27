@@ -1,0 +1,13 @@
+{
+	"recommendations": [
+		"ms-ceintl.vscode-language-pack-zh-hans",
+		"dbaeumer.vscode-eslint",
+		"esbenp.prettier-vscode",
+		"stuartzhang.stylelint-stzhang",
+		"bradlc.vscode-tailwindcss",
+		"irongeek.vscode-env",
+		"boussadjrabrahim.vue-script-setup-snippets",
+		"vue.vscode-typescript-vue-plugin",
+		"octref.vetur"
+	]
+}

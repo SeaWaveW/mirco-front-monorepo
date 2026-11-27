@@ -1,0 +1,54 @@
+{
+	"vueCompilerOptions": {
+		"target": 2.7
+	},
+	"references": [
+		// { "path": "./.setting/tsconfig/webpack.json" }
+	],
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"strict": true,
+		"jsx": "preserve",
+		"moduleResolution": "node",
+		"resolveJsonModule": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"forceConsistentCasingInFileNames": true,
+		"useDefineForClassFields": true,
+		"sourceMap": true,
+		"baseUrl": ".",
+		"types": [
+			"webpack-env",
+			"unplugin-vue-define-options/macros-global",
+			"@saco/types"
+		],
+		"paths": {
+			"@/*": ["./*"]
+		},
+		"lib": ["esnext", "dom", "dom.iterable", "scripthost"]
+	},
+	"include": [
+		"vue-shine.d.ts",
+		"auto-imports.d.ts",
+		"api",
+		"components",
+		"config",
+		"directives",
+		"store",
+		"utils",
+		"views",
+		"theme",
+		"i18n"
+	],
+	"exclude": [
+		"node_modules",
+		"dist",
+		"public",
+		"babel.config.js",
+		"vue.config.js",
+		"postcss.config.js",
+		"tailwind.config.js"
+	]
+}

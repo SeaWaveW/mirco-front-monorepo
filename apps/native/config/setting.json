@@ -1,0 +1,16 @@
+{
+	"about": {
+		"name": "about",
+		"params": ["no"],
+		"meta": {
+			"title": "关于"
+		}
+	},
+	"login": {
+		"name": "login",
+		"params": ["no", "no2"],
+		"meta": {
+			"title": "登录"
+		}
+	}
+}

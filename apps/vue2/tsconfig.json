@@ -1,0 +1,35 @@
+{
+	"compilerOptions": {
+		"target": "esnext",
+		"module": "esnext",
+		"strict": true,
+		"jsx": "preserve",
+		"importHelpers": true,
+		"moduleResolution": "node",
+		"experimentalDecorators": true,
+		"skipLibCheck": true,
+		"esModuleInterop": true,
+		"allowSyntheticDefaultImports": true,
+		"forceConsistentCasingInFileNames": true,
+		"useDefineForClassFields": true,
+		"sourceMap": true,
+		"baseUrl": "./",
+		"types": ["node", "webpack-env", "bmapgl", "@saco/types"],
+		"paths": {
+			"!/*": ["../main/*"],
+			"#/*": ["config/*"],
+			"@/*": ["src/*"]
+		},
+		"lib": ["esnext", "dom", "dom.iterable", "scripthost"]
+	},
+	"include": [".setting/types", "config", "src"],
+	"exclude": [
+		"node_modules",
+		"dist",
+		"public",
+		"babel.config.js",
+		"vue.config.js",
+		"postcss.config.js",
+		"tailwind.config.js"
+	]
+}

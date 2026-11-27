@@ -1,0 +1,224 @@
+{
+	// 每次保存自动格式化
+	"editor.formatOnSave": true,
+	// 保存格式化
+	"editor.codeActionsOnSave": {
+		"source.fixAll": "explicit",
+		"source.fixAll.stylelint": "explicit",
+		"source.fixAll.eslint": "explicit"
+	},
+	/* ------------------------------ vetur ------------------------------ */
+	"vetur.validation.template": false, // 不校验tempalte
+	"vetur.validation.script": true, // 校验script
+	/* ------------------------------ prettier ------------------------------ */
+	// 最大行长
+	"prettier.printWidth": 160, // 最大行长
+	// 使用制表符而不是空格缩进行
+	"prettier.useTabs": true,
+	// 指定每个缩进级别的空格数
+	"prettier.tabWidth": 2,
+	// 在语句的末尾打印分号
+	"prettier.semi": false,
+	// 使用单引号而不是双引号
+	"prettier.singleQuote": true,
+	/**
+	 * 引用对象中的属性时更改
+	 * "as-needed"- 仅在需要时在对象属性周围添加引号。
+	 * "consistent"- 如果对象中的至少一个属性需要引号，请引用所有属性。
+	 * "preserve"- 尊重对象属性中引号的输入使用。
+	 */
+	"prettier.quoteProps": "as-needed",
+	// 在 JSX 中使用单引号而不是双引号
+	"prettier.jsxSingleQuote": true,
+	/**
+	 * 在多行逗号分隔的句法结构中尽可能打印尾随逗号
+	 * "es5"- 在 ES5 中有效的尾随逗号（对象、数组等）。TypeScript 中的类型参数中没有尾随逗号。
+	 * "none"- 没有尾随逗号。
+	 * "all"- 尽可能使用尾随逗号（包括函数参数和调用）。要运行，以这种方式格式化的 JavaScript 代码需要一个支持 ES2017（Node.js 8+ 或现代浏览器）或下级编译的引擎。这还可以在 TypeScript 中的类型参数中启用尾随逗号（自 2018 年 1 月发布的 TypeScript 2.7 起支持）。
+	 */
+	"prettier.trailingComma": "es5",
+	// 在对象文字中的括号之间打印空格
+	"prettier.bracketSpacing": true,
+	// 将>多行 HTML（HTML、JSX、Vue、Angular）元素放在最后一行的末尾，而不是单独放在下一行（不适用于自闭合元素）
+	"prettier.bracketSameLine": true,
+	/**
+	 * 在唯一的箭头函数参数周围包含括号。
+	 * always"- 始终包括括号。例子：(x) => x
+	 * "avoid"- 尽可能省略括号。例子：x => x
+	 */
+	"prettier.arrowParens": "always",
+	/**
+	 * markdown 文本的换行
+	 * 默认情况下，Prettier 不会更改 markdown 文本的换行，因为某些服务使用换行敏感的渲染器，例如 GitHub 评论和 BitBucket。要让 Prettier 将散文包装到打印宽度，请将此选项更改为“始终”。如果您希望 Prettier 强制所有散文块在一行上并依赖编辑器/查看器软包装，您可以使用"never".
+	 * "always"- 如果散文超过打印宽度，则换行。
+	 * "never"- 将每个散文块展开成一行。
+	 * "preserve"- 什么都不做，让散文保持原样。首次在 v1.9.0 中可用
+	 */
+	"prettier.proseWrap": "preserve",
+	/**
+	 * HTML 空白敏感性
+	 * 指定 HTML、Vue、Angular 和 Handlebars 的全局空格敏感性。有关详细信息，请参阅空格敏感格式。
+	 * "css"- 尊重 CSSdisplay属性的默认值。对于与处理相同的车把strict。
+	 * "strict"- 所有标签周围的空格（或缺少空格）被认为是重要的。
+	 * "ignore"- 所有标签周围的空白（或缺少它）被认为是微不足道的。
+	 */
+	"prettier.htmlWhitespaceSensitivity": "css",
+	/**
+	 * Vue 文件脚本和样式标签缩进
+	 * 是否缩进 Vue 文件中的代码<script>和<style>标签。有些人（比如Vue 的创建者）不会缩进来保存缩进级别，但这可能会破坏编辑器中的代码折叠。
+	 * false- 不要在 Vue 文件中缩进脚本和样式标签。
+	 * true- 在 Vue 文件中缩进脚本和样式标签。
+	 */
+	"prettier.vueIndentScriptAndStyle": false,
+	/**
+	 * 行结束
+	 * "lf"– 仅换行 ( \n)，常见于 Linux 和 macOS 以及 git repos 内部
+	 * "crlf"- 回车 + 换行字符 ( \r\n)，常见于 Windows
+	 * "cr"- 仅回车字符 ( \r)，很少使用
+	 * "auto"- 保持现有的行尾（一个文件中的混合值通过查看第一行之后使用的内容进行标准化）
+	 */
+	"prettier.endOfLine": "auto", // 解决eslint行尾报错( Delete `␍`eslint(prettier/prettier)  )
+	/**
+	 * 嵌入式语言格式
+	 * 控制 Prettier 是否格式化文件中嵌入的引用代码。
+	 * "auto"- 如果 Prettier 可以自动识别嵌入代码，请格式化它。
+	 * "off"- 永远不要自动格式化嵌入代码。
+	 */
+	"prettier.embeddedLanguageFormatting": "auto",
+	/**
+	 * 每行单个属性
+	 * 在 HTML、Vue 和 JSX 中每行强制执行单个属性。
+	 * false- 不要每行强制执行单个属性。
+	 * true- 每行强制执行单个属性。
+	 */
+	"prettier.singleAttributePerLine": true,
+	/* ------------------------------ eslint ------------------------------ */
+	"eslint.options": {
+		"configFile": "/eslint.json"
+	},
+	/* ------------------------------ stylelint ------------------------------ */
+	/* css */
+	"css.completion.completePropertyWithSemicolon": true,
+	"css.completion.triggerPropertyValueCompletion": true,
+
+	"css.format.braceStyle": "expand",
+	"css.format.maxPreserveNewLines": 1,
+	"css.format.newlineBetweenRules": true,
+	"css.format.newlineBetweenSelectors": true,
+	"css.format.preserveNewLines": true,
+	"css.format.spaceAroundSelectorSeparator": true,
+
+	"css.hover.documentation": true,
+	"css.hover.references": true,
+
+	"css.lint.boxModel": "warning",
+	"css.lint.compatibleVendorPrefixes": "warning",
+	"css.lint.duplicateProperties": "error",
+	"css.lint.emptyRules": "error",
+	"css.lint.float": "warning",
+	"css.lint.hexColorLength": "warning",
+	"css.lint.fontFaceProperties": "error",
+	"css.lint.idSelector": "error",
+	"css.lint.ieHack": "warning",
+	"css.lint.important": "error",
+	"css.lint.importStatement": "warning",
+	"css.lint.propertyIgnoredDueToDisplay": "warning",
+	"css.lint.universalSelector": "ignore",
+	"css.lint.unknownAtRules": "ignore", // error -> ignore 兼容tailwindcss
+	"css.lint.unknownProperties": "error",
+	"css.lint.unknownVendorSpecificProperties": "error",
+	"css.lint.vendorPrefix": "error",
+	"css.lint.zeroUnits": "error",
+
+	"css.validate": true,
+	"[css]": {
+		"editor.suggest.insertMode": "replace",
+		"breadcrumbs.symbolSortOrder": "position",
+		"editor.acceptSuggestionOnCommitCharacter": true,
+		"editor.acceptSuggestionOnEnter": "smart"
+	},
+	/* scss */
+	"scss.completion.completePropertyWithSemicolon": true,
+	"scss.completion.triggerPropertyValueCompletion": true,
+
+	"scss.format.braceStyle": "expand",
+	"scss.format.maxPreserveNewLines": 1,
+	"scss.format.newlineBetweenRules": true,
+	"scss.format.newlineBetweenSelectors": true,
+	"scss.format.preserveNewLines": true,
+	"scss.format.spaceAroundSelectorSeparator": true,
+
+	"scss.hover.documentation": true,
+	"scss.hover.references": true,
+
+	"scss.lint.boxModel": "ignore",
+	"scss.lint.compatibleVendorPrefixes": "ignore",
+	"scss.lint.duplicateProperties": "error",
+	"scss.lint.emptyRules": "error",
+	"scss.lint.float": "warning",
+	"scss.lint.fontFaceProperties": "error",
+	"scss.lint.hexColorLength": "warning",
+	"scss.lint.idSelector": "error",
+	"scss.lint.ieHack": "error",
+	"scss.lint.important": "error",
+	"scss.lint.importStatement": "ignore",
+	"scss.lint.propertyIgnoredDueToDisplay": "error",
+	"scss.lint.universalSelector": "error",
+	"scss.lint.unknownAtRules": "warning",
+	"scss.lint.unknownProperties": "error",
+	"scss.lint.unknownVendorSpecificProperties": "error",
+	"scss.lint.vendorPrefix": "error",
+	"scss.lint.zeroUnits": "error",
+
+	"scss.validate": true,
+
+	"[scss]": {
+		"breadcrumbs.symbolSortOrder": "position",
+
+		"editor.acceptSuggestionOnCommitCharacter": true,
+		"editor.acceptSuggestionOnEnter": "smart",
+		"editor.suggest.insertMode": "replace"
+	},
+	/* less */
+	"less.completion.completePropertyWithSemicolon": true,
+	"less.completion.triggerPropertyValueCompletion": true,
+
+	"less.format.braceStyle": "expand",
+	"less.format.maxPreserveNewLines": 1,
+	"less.format.newlineBetweenRules": true,
+	"less.format.newlineBetweenSelectors": true,
+	"less.format.preserveNewLines": true,
+	"less.format.spaceAroundSelectorSeparator": true,
+
+	"less.hover.documentation": true,
+	"less.hover.references": true,
+
+	"less.lint.boxModel": "ignore",
+	"less.lint.compatibleVendorPrefixes": "ignore",
+	"less.lint.duplicateProperties": "error",
+	"less.lint.emptyRules": "error",
+	"less.lint.float": "warning",
+	"less.lint.fontFaceProperties": "error",
+	"less.lint.hexColorLength": "warning",
+	"less.lint.idSelector": "error",
+	"less.lint.ieHack": "error",
+	"less.lint.important": "error",
+	"less.lint.importStatement": "ignore",
+	"less.lint.propertyIgnoredDueToDisplay": "error",
+	"less.lint.universalSelector": "error",
+	"less.lint.unknownAtRules": "warning",
+	"less.lint.unknownProperties": "error",
+	"less.lint.unknownVendorSpecificProperties": "error",
+	"less.lint.vendorPrefix": "error",
+	"less.lint.zeroUnits": "error",
+
+	"less.validate": true,
+
+	"[less]": {
+		"breadcrumbs.symbolSortOrder": "position",
+
+		"editor.acceptSuggestionOnCommitCharacter": true,
+		"editor.acceptSuggestionOnEnter": "smart",
+		"editor.suggest.insertMode": "replace"
+	}
+}

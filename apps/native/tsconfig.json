@@ -1,0 +1,23 @@
+{
+	"compilerOptions": {
+		"module": "ESNext",
+		"target": "ES5",
+		"lib": ["ES6", "DOM"],
+		"strict": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"moduleResolution": "Node",
+		"sourceMap": false,
+		"baseUrl": ".",
+		"types": ["node", "jquery", "@saco/types"],
+		"paths": {
+			"!/*": ["../main/*"],
+			"#/*": ["config/*"],
+			"@api/*": ["src/api/*"],
+			"@assets/*": ["src/assets/*"],
+			"@utils/*": ["src/utils/*"],
+			"@views/*": ["src/views/*"]
+		}
+	},
+	"exclude": ["node_modules", "dist", "public"]
+}

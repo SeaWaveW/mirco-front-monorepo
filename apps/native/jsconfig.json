@@ -1,0 +1,22 @@
+{
+	"compilerOptions": {
+		"target": "ESNext",
+		"module": "ESNext",
+		"moduleResolution": "node",
+		"checkJs": true,
+		"experimentalDecorators": true,
+		"allowSyntheticDefaultImports": true,
+		"baseUrl": "./",
+		"paths": {
+			"!/*": ["../main/*"],
+			"#/*": ["config/*"],
+			"@/*": ["src/*"],
+			"@api/*": ["src/api/*"],
+			"@assets/*": ["src/assets/*"],
+			"@utils/*": ["src/utils/*"],
+			"@views/*": ["src/views/*"]
+		}
+	},
+	"include": ["config", "src"],
+	"exclude": ["node_modules", "dist", "public"]
+}

@@ -1,0 +1,60 @@
+{
+	"name": "vue27",
+	"private": true,
+	"scripts": {
+		"serve": "npm run postinstall & dotenv -e .env.development vue-cli-service serve",
+		"server": "npm run serve",
+		"build:check": "dotenv -e .env.production vue-cli-service build --test",
+		"build": "dotenv -e .env.production vue-cli-service build --modern",
+		"postinstall": "node postinstall.js"
+	},
+	"engines": {
+		"node": ">=16.20.1",
+		"npm": ">=8.19.4"
+	},
+	"dependencies": {
+		"axios": "0.21.4",
+		"core-js": "^3.8.3",
+		"dayjs": "1.11.9",
+		"echarts": "^5.5.1",
+		"element-ui": "^2.15.14",
+		"pinia": "2.0.36",
+		"pinia-plugin-persist": "1.0.0",
+		"vue": "2.7.14",
+		"vue-router": "3.6.5"
+	},
+	"devDependencies": {
+		"@saco/script": "1.0.6",
+		"@saco/types": "*",
+		"@types/echarts": "^4.9.22",
+		"@types/node": "16",
+		"@types/webpack-env": "1.18.5",
+		"@vue/cli-plugin-babel": "4.5.19",
+		"@vue/cli-plugin-router": "4.5.19",
+		"@vue/cli-plugin-typescript": "4.5.19",
+		"@vue/cli-service": "4.5.19",
+		"autoprefixer": "9.8.8",
+		"babel-plugin-component": "1.1.1",
+		"compression-webpack-plugin": "5.0.2",
+		"css-loader": "4.3.0",
+		"css-to-js-object": "0.0.3",
+		"dotenv-cli": "7.3.0",
+		"image-webpack-loader": "8.1.0",
+		"raw-loader": "4.0.2",
+		"sass": "1.32.13",
+		"sass-loader": "10.0.3",
+		"sockjs-client": "1.5.1",
+		"tailwindcss": "1.9.6",
+		"terser-webpack-plugin": "4.2.3",
+		"ts-loader": "6.2.2",
+		"typescript": "4.5.5",
+		"unplugin-auto-import": "0.16.6",
+		"unplugin-vue-define-options": "0.11.2",
+		"unplugin-vue-setup-extend-plus": "1.0.0",
+		"vue-demi": "0.13.11",
+		"vue-loader": "15.10.1",
+		"webpack": "4.46.0",
+		"webpack-bundle-analyzer": "3.9.0",
+		"worker-loader": "3.0.8"
+	}
+}

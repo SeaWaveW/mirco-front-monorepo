@@ -1,0 +1,27 @@
+packages:
+    - apps/*
+    - packages
+
+# 子应用同时有 Vue 2.6、2.7、3，不能提升成同一份
+overrides:
+    bin-wrapper: npm:bin-wrapper-china
+    # 2.0.36 还在本地分支，仓库里没有这一版
+    '@saco/pinia': link:../saco-pinia
+    # Vue 2 产物 dist/vue2 还没发到 registry
+    '@saco/ui': link:../saco-ui
+    '@saco/theme': link:../saco-theme
+    '@saco/axios': link:../saco-axios
+    '@saco/web-lint': link:../web-lint
+
+allowBuilds:
+    '@parcel/watcher': true
+    core-js: true
+    cwebp-bin: true
+    esbuild: true
+    gifsicle: true
+    jpegtran-bin: true
+    mozjpeg: true
+    optipng-bin: true
+    pngquant-bin: true
+    vue-demi: true
+    yorkie: true

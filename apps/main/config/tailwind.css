@@ -1,0 +1,18 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* qiankun 在运行时才把页面挂进来，模板上写不上工具类 */
+.app-content > div,
+.app-content > div > div,
+.main-component > div {
+	@apply h-full w-full;
+}
+
+.main-component > div {
+	@apply overflow-auto rounded-lg p-1 shadow-page;
+}
+
+html[theme-type='dark'] .main-component > div {
+	@apply glass;
+}
